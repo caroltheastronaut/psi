@@ -1,5 +1,5 @@
 extends: default
 configuration:
-  pageTitle: As minhas notas
-  locale: pt-BR
+  pageTitle: Psicologia
+  locale: pt-PT
   baseUrl: caroltheastronaut.github.io/psi
