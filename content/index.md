@@ -1,7 +1,5 @@
 ---
-title: Início
+title: Bem-vinda às minhas notas
 ---
 
-- [[cognit/index|Psicologia Cognitiva]]
-- [[histor/index|História da Psicologia]]
-- [[neuroc/index|Neurociências]]
+Este é o meu site feito com Quartz.
