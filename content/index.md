@@ -1,5 +1,5 @@
 ---
-title: Bem-vinda às minhas notas
+title: Apontamentos de Psicologia
 ---
 
 Este é o meu site feito com Quartz.
