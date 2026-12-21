@@ -1,0 +1,17 @@
+extends: default
+configuration:
+  pageTitle: Apontamentos de Psicologia
+  locale: pt-BR
+  baseUrl: utilizador.github.io/psi
+  analytics: null
+  slugs:
+    stripDiacritics: true
+plugins:
+  - source: "@quartz-community/explorer"
+    options:
+      sort: [folder, name]
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/utilizador/psi
+        Discord Community: null
