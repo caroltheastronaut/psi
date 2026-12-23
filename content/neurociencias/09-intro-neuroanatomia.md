@@ -1,5 +1,7 @@
 ---
 title: "09. Introdução à Neuroanatomia (aula prática de 17 de outubro)"
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 #### Sistema nervoso
