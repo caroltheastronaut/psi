@@ -1,5 +1,7 @@
 ---
 title: "11. Eletrofisiologia e Potenciais Evocados (aula prática)"
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 > [!important] 2.º momento de avaliação
