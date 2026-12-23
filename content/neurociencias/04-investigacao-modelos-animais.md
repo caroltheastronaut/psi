@@ -1,5 +1,7 @@
 ---
 title: "04. Investigação em modelos animais"
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 ### Introdução
