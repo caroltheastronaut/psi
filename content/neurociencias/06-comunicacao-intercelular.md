@@ -6,7 +6,7 @@ title: "06. Introdução à comunicação intercelular"
 
 A **comunicação intercelular** são as formas como as células trocam informação, diretamente ou pelo ambiente, para coordenar funções. Os tipos sobrepõem-se e são difíceis de separar. Só as **células nervosas e musculares** fazem **sinalização rápida a longa distância**, embora os seus canais iónicos não difiram fundamentalmente dos de outras células.
 
-### 1. Comunicação celular
+### Comunicação celular
 
 Coordena células, tecidos e órgãos. Uma célula emite um **sinal** (proteína, hormona, neurotransmissor, nucleótido), que pode ser químico, elétrico ou de contacto. A célula-alvo recebe-o num **recetor** e dá uma **resposta**: alteração da **expressão genética**, do **metabolismo** ou **elétrica** (potencial de membrana, transmissão sináptica, contração muscular).
 
@@ -29,13 +29,13 @@ Os sinais **hidrossolúveis** ligam-se a **recetores de membrana**. Os **liposso
 
 Unidades da proteína **conexina** formam canais que ligam os citoplasmas e deixam passar iões e pequenas moléculas, igualando a composição das duas células. No sistema nervoso existem nos **astrócitos**, que comunicam por correntes elétricas.
 
-### 2. Ácidos nucleicos e código genético
+### Ácidos nucleicos e código genético
 
 Os **ácidos nucleicos** guardam a informação genética, levam-na ao citoplasma para produzir proteínas e copiam-se para a descendência. São cadeias de **nucleótidos**: **pentose** mais **base azotada** mais **grupos fosfato**. As **pirimidinas** são a citosina, a timina e o uracilo. As **purinas** são a guanina e a adenina. O **RNA** tem cadeia simples, **ribose**, bases C, G, A e **U**, é curto e **transfere** informação. O **DNA** tem cadeia dupla, **desoxirribose**, bases C, G, A e **T**, é longo e **armazena** informação.
 
 *[Figura: Ácidos nucleicos]*
 
-#### 2.1. DNA
+#### DNA
 
 ##### Estrutura primária
 
@@ -55,7 +55,7 @@ São cerca de **2 m de DNA por célula**, compactado em **nucleossomas** ("conta
 
 Armazena a informação genética, mas cada gene só se expressa em certas células e momentos. A **replicação** faz do DNA o **material hereditário**. Os erros não corrigidos são **mutações**, motor da **evolução**.
 
-#### 2.2. RNA
+#### RNA
 
 Tem cadeia simples, com estrutura 3D muito variável.
 
@@ -64,17 +64,17 @@ Tem cadeia simples, com estrutura 3D muito variável.
 - **RNAn (nucleolar)**: feito no **nucléolo** (onde se fabricam os componentes dos ribossomas). É precursor de três dos quatro RNAr.
 - **RNAt (transferência)**: tem forma de **folha de trevo**. Liga-se ao RNAm por complementaridade e transporta um **aminoácido**.
 
-#### 2.3. Transcrição
+#### Transcrição
 
 É a cópia de DNA para RNA, no **núcleo**, pela **RNA-polimerase**. Se o gene codifica uma proteína, forma-se RNAm. Os outros RNA cumprem diretamente a sua função.
 
-#### 2.4. Tradução
+#### Tradução
 
 No **ribossoma** (livre, no envelope nuclear, nas mitocôndrias ou no retículo rugoso), com os RNAt, o RNAm é convertido numa sequência de **aminoácidos**. Muda-se de linguagem: cada **codão** (três nucleótidos) define um aminoácido. **As proteínas são sequências de aminoácidos.**
 
 *[Figura: Síntese proteica]*
 
-#### 2.5. O código genético é simultaneamente universal e degenerado
+#### O código genético é simultaneamente universal e degenerado
 
 O **código genético** liga codões a aminoácidos. As suas características são:
 
@@ -87,7 +87,7 @@ Por exemplo, alterações no gene **HBB** (cadeia beta da **hemoglobina**) assoc
 
 *[Figura: Código genético]*
 
-#### 2.6. Dogma central da biologia molecular
+#### Dogma central da biologia molecular
 
 O dogma foi descrito por **Francis Crick**. O DNA **replica-se** (DNA-polimerase), **transcreve-se** em RNA e o RNA **traduz-se** em proteína. A informação passa de ácido nucleico para ácido nucleico ou para proteína, mas, uma vez na proteína, **não sai**. As exceções descobertas são o RNA com **autorreplicação** e a **retrotranscrição** (vírus que convertem RNA em DNA). A aula liga tudo numa sequência: comunicação intercelular, sinalização intracelular, regulação da expressão genética, síntese proteica e alterações funcionais da célula.
 
