@@ -1,5 +1,7 @@
 ---
 title: "01. Perspetiva histórica, âmbito e níveis de análise em neurociências"
+date: 2026-09-15
+modified: 2026-09-15
 ---
 
 ### Introdução
