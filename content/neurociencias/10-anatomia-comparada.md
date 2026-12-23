@@ -1,5 +1,7 @@
 ---
 title: "10. Anatomia comparada (aula prática de 7 de novembro)"
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 #### Laboratório de dissecção
