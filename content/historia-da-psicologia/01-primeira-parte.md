@@ -1,5 +1,5 @@
 ---
-Title: "01. Primeira parte"
+title: "01. Primeira parte"
 ---
 
 ## O que é a Psicologia?
