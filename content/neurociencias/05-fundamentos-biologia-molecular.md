@@ -1,5 +1,7 @@
 ---
 title: "05. Fundamentos de biologia molecular"
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 ### Introdução
