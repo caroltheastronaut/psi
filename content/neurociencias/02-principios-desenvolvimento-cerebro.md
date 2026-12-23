@@ -1,7 +1,7 @@
 ---
 title: "02. Princípios gerais do desenvolvimento do cérebro"
-date: 2026-09-15
-modified: 2026-09-15
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 ### Desenvolvimento, Filogenia e Ontogenia
