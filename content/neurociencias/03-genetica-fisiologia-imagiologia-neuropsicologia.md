@@ -40,7 +40,6 @@ Para Descartes, mente e matéria são diferentes. Para **John Searle**, a mente 
 
 Segundo **Vaidya et al. (2019)**, há técnicas de (1) **correlação** (neuroimagem: fMRI, EEG, MEG, PET), (2) **manipulação** (estimulação, fármacos, optogenética) e (3) **lesão/terminação** (lesões, doenças neurodegenerativas, neurotoxinas). Só a manipulação e a lesão estabelecem **causalidade** (o cérebro como causa e a cognição como consequência). **Correlação não é causalidade.**
 
-![Categorias de técnicas (Vaidya et al., 2019]({{ '/assets/images/neurociencias/neurociencias-024.jpeg' | relative_url }})
 *[Figura: Categorias de técnicas (Vaidya et al., 2019)]*
 
 ### Técnicas de neuroimagem, ou registo direto das estruturas/funções cerebrais
