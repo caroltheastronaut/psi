@@ -1,5 +1,7 @@
 ---
 title: "01. Primeira parte"
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 ## O que é a Psicologia?
