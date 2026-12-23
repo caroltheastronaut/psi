@@ -1,7 +1,7 @@
 ---
-title: Psicologia cognitiva
+title: Psicologia Cognitiva
 ---
 
-Apontamentos da UC de Psicologia cognitiva — Licenciatura em Psicologia.
+Apontamentos da UC de Psicologia Cognitiva — Licenciatura em Psicologia.
 
 **Apontamentos:**
