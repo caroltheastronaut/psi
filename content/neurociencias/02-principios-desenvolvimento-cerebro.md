@@ -1,5 +1,5 @@
 ---
-title: "Princípios gerais de desenvolvimento do Cérebro"
+title: "Princípios gerais do desenvolvimento do cérebro"
 ---
 
 ### Desenvolvimento, Filogenia e Ontogenia
