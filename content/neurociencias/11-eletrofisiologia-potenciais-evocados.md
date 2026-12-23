@@ -2,14 +2,14 @@
 title: "11. Eletrofisiologia e Potenciais Evocados (aula prática)"
 ---
 
-### 1. Identificar neurónios individuais
+### Identificar neurónios individuais
 
 - Cada elétrodo tem **4 canais** que captam os mesmos picos com intensidades diferentes.
 - Picos com o **mesmo padrão nos 4 canais** são agrupados e atribuídos a um neurónio; a média dá a sua **forma de onda média**.
 - O neurónio não se vê: **infere-se** a partir de padrões suficientemente distintos. Num canal há 3–4 neurónios; no total, algumas dezenas.
 - Analogia: atribuir frases gravadas a vozes diferentes pelo timbre, sem saber quem fala.
 
-### 2. Procedimento com o animal
+### Procedimento com o animal
 
 - Cirurgia sob anestesia; registo com o rato **acordado e em movimento livre**, 2–3 semanas depois.
 - No fim o animal morre, para obter **fatias do cérebro** e confirmar a posição dos elétrodos.
@@ -17,7 +17,7 @@ title: "11. Eletrofisiologia e Potenciais Evocados (aula prática)"
 - Treino diário de **3–4 meses** numa tarefa comportamental.
 - Vantagem: medir a **atividade cerebral durante o comportamento**.
 
-### 3. Perceção do tempo e hipocampo
+### Perceção do tempo e hipocampo
 
 Sentimos o tempo sem ter um **órgão dedicado** a ele. Estudos anteriores apontavam para o **hipocampo**.
 
@@ -35,12 +35,12 @@ Sentimos o tempo sem ter um **órgão dedicado** a ele. Estudos anteriores apont
 - Os neurónios disparam **em sequência**, cada um num momento da espera.
 - Conclusão: o hipocampo parece codificar o tempo com **sequências de células**, cada uma a representar um bocado do intervalo.
 
-### 4. Vantagens da eletrofisiologia
+### Vantagens da eletrofisiologia
 
 - É invasiva e feita em animais, mas revela **mecanismos básicos**; em humanos só em cirurgias raras (ex.: epilepsia).
 - Grande trunfo: **resolução temporal**. Aqui: 30 000 amostras por segundo em cada um de 120 canais, o que permite ver potenciais de ação individuais. A ressonância magnética não o consegue.
 
-### 5. Três formas de analisar o EEG
+### Três formas de analisar o EEG
 
 Os dados recolhem-se sempre da mesma forma; muda o **ponto de vista da análise**.
 
@@ -48,7 +48,7 @@ Os dados recolhem-se sempre da mesma forma; muda o **ponto de vista da análise*
 - **Domínio das frequências:** quanta atividade de cada banda (alfa, teta…) existe, sem saber quando.
 - **Tempo-frequência:** a frequência e quando ocorreu (ex.: teta aumenta após estímulos a memorizar).
 
-### 6. Potenciais evocados (ERP)
+### Potenciais evocados (ERP)
 
 **Potencial evocado** = sinal elétrico provocado por um evento externo (estímulo) ou interno (ex.: carregar num botão), numa experiência controlada pelo investigador.
 
@@ -94,7 +94,7 @@ Usam-se muitos ensaios para **reduzir o ruído e maximizar o sinal**.
 - Funciona como **régua**: comparar amplitudes entre grupos (ex.: jovens com e sem uso intenso de redes sociais).
 - Outros componentes com protocolos padronizados: N400, P600, *mismatch negativity*.
 
-### 7. Revisão do P300
+### Revisão do P300
 
 - Protocolo *oddball*: estímulo **standard** (frequente) e **alvo** (raro). Instrução: detetar o raro e contar quantas vezes aparece, para a pessoa estar focada e à espera dele.
 - O P300 surge por volta dos **300 ms** após o alvo. Liga-se à **avaliação e categorização** de algo novo e à **atualização da memória de trabalho**.
@@ -102,7 +102,7 @@ Usam-se muitos ensaios para **reduzir o ruído e maximizar o sinal**.
 - **P3a (novidade):** algo nunca visto ou ouvido, totalmente inesperado (ex.: uma buzina de carro a meio da tarefa). É ligeiramente **mais anterior** e de **maior amplitude**. Com a repetição torna-se esperado e a amplitude **diminui**.
 - **P3b (clássico):** a amplitude depende da dificuldade de detetar o alvo, da sua frequência e das instruções (contar vs. só ouvir). Tudo isto muda os **recursos cognitivos** dedicados à tarefa: mais recursos, maior P3b.
 
-### 8. Pesquisar e ler artigos científicos
+### Pesquisar e ler artigos científicos
 
 #### Pesquisa
 
@@ -128,7 +128,7 @@ Triagem: título, depois resumo, e só então a leitura. As revisões de literat
 
 Um artigo pode estar errado e não temos de concordar. Discordar exige argumentos científicos (métodos, estatística, outros estudos). A ciência faz-se por correção contínua.
 
-### 9. Gestores de referências (Zotero)
+### Gestores de referências (Zotero)
 
 - Exemplos: **Zotero** (usado na aula), Mendeley, EndNote. Usar só um.
 - **Identificadores:** **DOI** = código único de um objeto digital (o mais seguro); **ISBN** = livros; **PMID** = n.º do PubMed.
@@ -138,13 +138,13 @@ Um artigo pode estar errado e não temos de concordar. Discordar exige argumento
 - **Bibliografia:** gerada num clique e atualizada quando se removem citações. Muda-se de estilo (Chicago, numérico…) sem reescrever.
 - **Sem identificador:** introduzir os dados à mão. O ISBN importa a referência, mas raramente o PDF (só em acesso aberto), e num livro editado só importa o livro, não o capítulo.
 
-### 10. Trabalho de grupo
+### Trabalho de grupo
 
 - Grupos de **3–4**. Escolher um tema de interesse (ex.: memória, linguagem, processamento emocional, autismo, processamento auditivo).
 - Encontrar um **potencial evocado** associado (ex.: P300, N400, P600) e um **artigo relevante** sobre ele.
 - É uma introdução: no próximo semestre aprofundam-se os componentes e desenha-se uma experiência própria.
 
-### 11. Discussão dos artigos dos grupos
+### Discussão dos artigos dos grupos
 
 O EEG aparece muito na literatura porque é **fácil, barato e não invasivo**, e os resultados são difíceis de falsear. Serve de **régua** para medir processos; um componente só importa pelo que nos diz sobre o comportamento.
 
