@@ -2,7 +2,7 @@
 title: "11. Eletrofisiologia e Potenciais Evocados (aula prática)"
 ---
 
-[!important] Matéria para 2º momento de avaliação a partir daqui.
+> [!important] Matéria para 2º momento de avaliação a partir daqui.
 
 ### Identificar neurónios individuais
 
