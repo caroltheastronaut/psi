@@ -16,7 +16,7 @@ A **glia** inclui a **macroglia** e a **microglia**. Na macroglia estão (1) os 
 
 *[Figura: Células da glia]*
 
-### 1. A teoria celular
+### A teoria celular
 
 **Robert Hooke** (1665) chamou **células** aos elementos dos tecidos vegetais. **Van Leeuwenhoek** viu bactérias e glóbulos vermelhos. **Theodor Schwann** (1839) descreveu o **metabolismo celular**. A **célula** é a unidade mais pequena de um ser vivo capaz de **nutrir-se, interagir e reproduzir-se de forma autónoma**. Segundo a leitura, a célula é (1) a **unidade morfológica**, (2) a **unidade fisiológica**, (3) originada por **divisão** de outra (*omnis cellula ex cellula*) e (4) a **unidade genética**, transmissível aos descendentes. A aula junta mais três princípios: (5) a atividade do organismo é a soma da das células, (6) o metabolismo ocorre dentro das células e (7) todas partilham química e processos bioquímicos. As células formam **tecidos**, que formam **órgãos**, que formam **sistemas**, que formam o **organismo**.
 
@@ -28,21 +28,21 @@ As **procarióticas** (bactérias, Archaea) são simples, sem núcleo nem organe
 
 *[Figura: Células procarióticas e eucarióticas]*
 
-### 2. Elementos constituintes de uma célula eucariótica
+### Elementos constituintes de uma célula eucariótica
 
 A **membrana plasmática** envolve o **citoplasma**, que contém **organelos** e reservas num meio aquoso, o **citosol**. A eucariótica tem uma **rede de membranas** que compartimenta o conteúdo.
 
 *[Figura: Componentes da célula eucariótica]*
 
-#### 2.1. Membrana plasmática
+#### Membrana plasmática
 
 É uma **bicamada lipídica** com proteínas. Os componentes movem-se no seu plano (**estrutura fluida**). É **semipermeável**: bloqueia a maioria das substâncias hidrossolúveis, e proteínas **transportadoras** permitem a passagem seletiva. As proteínas de superfície funcionam como "antenas" que detetam o meio.
 
-#### 2.2. Citosol
+#### Citosol
 
 É **água e iões** com aminoácidos, nucleótidos, enzimas e fibras. É onde ocorrem muitas reações. Pode ser líquido ou **gelatinoso** conforme a **densidade do citoesqueleto** na zona.
 
-#### 2.3. Organelos não membranosos
+#### Organelos não membranosos
 
 ##### Citoesqueleto
 
@@ -52,7 +52,7 @@ Fibras que crescem e encolhem nas pontas. Definem a **forma da célula**, os **m
 
 Faz a **síntese de proteínas**. Tem **duas subunidades** de **RNAr** e proteínas, que se unem ao receber um RNA.
 
-#### 2.4. Organelos membranosos
+#### Organelos membranosos
 
 ##### Núcleo
 
@@ -74,13 +74,13 @@ Rede de tubos e cisternas. O **rugoso** tem ribossomas e sintetiza proteínas de
 
 **Placas achatadas e empilhadas** entre o retículo e a membrana. As suas **enzimas amadurecem** as proteínas vindas do retículo rugoso, que saem **embaladas em vesículas** para a membrana.
 
-#### 2.5. Organelos energéticos
+#### Organelos energéticos
 
 ##### Mitocôndria
 
 Tem **duas membranas**, a interna com **pregas**. Faz a **oxidação** de ácidos gordos e açúcares e produz energia sob a forma de **ATP**. O **metabolismo** é o conjunto de reações para obter energia ou sintetizar moléculas.
 
-### 3. Composição da membrana plasmática
+### Composição da membrana plasmática
 
 ##### Bicamada lipídica
 
@@ -96,7 +96,7 @@ Determinam a maioria das funções. As **integrais** atravessam toda a membrana 
 
 Açúcares ligados a lípidos (**glicolípidos**) ou a proteínas (**glicoproteínas**), juntos no Golgi, formam na face externa o **glicocálix**. Serve para **interagir, comunicar e reconhecer** outras células e, no estômago, dá **proteção química** contra os ácidos.
 
-### 4. Transporte através da membrana plasmática
+### Transporte através da membrana plasmática
 
 A membrana tem de ser **semipermeável** e permitir **passagem seletiva** e **bombeamento ativo**. Assim a célula obtém nutrientes, elimina resíduos, regula iões, produz energia e comunica. Entre **15% e 30%** das proteínas de membrana fazem transporte, e dividem-se em **transportadoras** e **de canal**.
 
