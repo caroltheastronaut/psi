@@ -92,3 +92,23 @@ O **Brain Tutor** é um programa de exploração neuroanatómica que alterna vis
 #### Atlas 3D da Universidade de Harvard e anatomia comparativa
 
 O atlas organiza-se pelos planos axial, sagital e coronal e pelas "fatias" de aquisição. Compara a RM em **T1** (realça os lípidos) e **T2** (realça a água) com **T1-FDG** (atividade metabólica, com fluorodesoxiglicose, sobreposta à RM). O **fórnix** é a principal via eferente do **hipocampo**. Estruturas a identificar nos modelos: putâmen, córtex orbitofrontal, cerebelo, tálamo, hipotálamo, hipófise, hipocampo, septo, corpo caloso, cíngulo anterior, pedúnculos cerebrais, bulbo raquidiano, epífise, amígdala, ínsula, cabeça do caudado, giros e sulcos.
+
+#### Microscópios
+
+Os componentes mecânicos do microscópio são o tubo ou canhão, o braço, o parafuso micrométrico, o parafuso macrométrico, o revólver, as pinças, a platina ou mesa e o pé ou base.
+
+*[Figura: Componentes mecânicos do microscópio]*
+
+#### Córtex
+
+O córtex tem **seis camadas**: (1) **molecular** (ou plexiforme); (2) **granular externa**; (3) **piramidal externa**; (4) **granular interna**; (5) **piramidal interna** (ou ganglionar); (6) **multiforme** (ou fusiforme). Abaixo fica a **substância branca**.
+
+*[Figura: Camadas do córtex]*
+
+*[Figura: Substância cinzenta e substância branca]*
+
+#### Cerebelo
+
+O cerebelo tem uma **camada molecular**, uma **camada de células de Purkinje** e uma **camada granular**, sobre a substância branca.
+
+*[Figura: Camadas do cerebelo e célula de Purkinje]*
