@@ -1,5 +1,5 @@
 ---
-Title: "02. Segunda parte"
+title: "02. Segunda parte"
 ---
 
 > [!todo] 2.º momento de avaliação
