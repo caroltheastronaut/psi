@@ -80,3 +80,25 @@ O **EEG** capta, com uma touca de elétrodos, a atividade elétrica do córtex d
 Regista a resposta a um estímulo controlado, repetido dezenas ou centenas de vezes. A **média** elimina o ruído e isola a resposta (**ERP**). Por exemplo, "Gosto do meu café com sapatos" provoca a **N400**.
 
 *[Figura: EEG e ERP]*
+
+### 1.4. Técnicas de registo indireto da atividade cerebral
+
+#### 1.4.1. Eletromiografia (EMG)
+
+Regista a contração muscular com elétrodos na pele para inferir atividade motora. Ajuda a avaliar ansiedade, stress ou alterações da consciência e marca o início exato de um movimento.
+
+#### 1.4.2. Condutância da pele
+
+A **transpiração** aumenta a condutância. Reflete a ativação do **sistema nervoso autónomo (SNA)** na emoção e é muito usada em estudos de emoção.
+
+#### 1.4.3. Dilatação da pupila
+
+A pupila responde à luz, mas também a estados emocionais. Perante ameaça, o SNA dilata-a, acelera o coração e a respiração e desvia o sangue para os músculos. É um **correlato da ativação do SNA**, útil no stress.
+
+### 1.5. Estimulação magnética transcraniana
+
+Técnica **não invasiva**: um campo magnético externo induz correntes que **inibem** ou **excitam** o córtex, de forma **transitória**. Estabelece relações funcionais diretas e usa-se em investigação, tratamento, recuperação de lesões e diagnóstico.
+
+### 1.6. Estimulação elétrica cortical
+
+Usada **só em neurocirurgia**, muitas vezes com o doente acordado. Um elétrodo bipolar inserido por **cirurgia estereotáxica** dispara atividade numa região (**ganho de função**, complementar à lesão). Já trata a doença de Parkinson.
