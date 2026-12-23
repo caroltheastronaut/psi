@@ -1,5 +1,7 @@
 ---
 title: "03. Contributos da genética, fisiologia, imagiologia e da neuropsicologia"
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 ### Introdução
