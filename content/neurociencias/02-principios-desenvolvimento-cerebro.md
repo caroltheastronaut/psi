@@ -82,7 +82,4 @@ Este princípio assenta na **neuroplasticidade**: um ambiente rico em linguagem 
 Crianças institucionalizadas têm em adultas **menor volume cerebral** e diferenças frontais e temporais, mesmo após anos em família (Mackes et al., 2020). Alguns défices persistem, com melhorias possíveis por intervenção intensiva. A privação afeta também o **fascículo uncinado**. Nos estudos de **Harlow**, macacos isolados nos primeiros 6 meses tiveram efeitos sociais adversos.
 
 ![[neuro-02-10.png]]
-*Figura: Volume cerebral com e sem privação*
-
-![[neuro-02-11.png]]
-*Figura: Fascículo uncinado e macacos de Harlow*
+*Figura: Volume cerebral com e sem privação | Fascículo uncinado e macacos de Harlow*
