@@ -93,6 +93,7 @@ O **Brain Tutor** é um programa de exploração neuroanatómica que alterna vis
 
 O atlas organiza-se pelos planos axial, sagital e coronal e pelas "fatias" de aquisição. Compara a RM em **T1** (realça os lípidos) e **T2** (realça a água) com **T1-FDG** (atividade metabólica, com fluorodesoxiglicose, sobreposta à RM). O **fórnix** é a principal via eferente do **hipocampo**. Estruturas a identificar nos modelos: putâmen, córtex orbitofrontal, cerebelo, tálamo, hipotálamo, hipófise, hipocampo, septo, corpo caloso, cíngulo anterior, pedúnculos cerebrais, bulbo raquidiano, epífise, amígdala, ínsula, cabeça do caudado, giros e sulcos.
 
+### Histologia do cérebro
 #### Microscópios
 
 Os componentes mecânicos do microscópio são o tubo ou canhão, o braço, o parafuso micrométrico, o parafuso macrométrico, o revólver, as pinças, a platina ou mesa e o pé ou base.
