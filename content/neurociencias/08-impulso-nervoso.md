@@ -1,5 +1,7 @@
 ---
 title: "08. Impulso nervoso e neurotransmissão"
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 ### Introdução
