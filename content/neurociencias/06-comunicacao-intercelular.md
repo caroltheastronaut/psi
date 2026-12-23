@@ -1,5 +1,7 @@
 ---
 title: "06. Introdução à comunicação intercelular"
+date: 2026-12-22
+modified: 2026-12-22
 ---
 
 ### Introdução
