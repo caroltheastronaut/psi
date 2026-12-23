@@ -2,6 +2,8 @@
 title: "11. Eletrofisiologia e Potenciais Evocados (aula prática)"
 ---
 
+[!important] Matéria para 2º momento de avaliação a partir daqui.
+
 ### Identificar neurónios individuais
 
 - Cada elétrodo tem **4 canais** que captam os mesmos picos com intensidades diferentes.
