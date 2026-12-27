@@ -4,8 +4,6 @@ date: 2026-12-27
 modified: 2026-12-27
 ---
 
-## Cognição: Abordagem conceptual e metodológica do pensamento
-
 ## Introdução
 
 O interesse pela mente e pelo cérebro tem crescido neste milénio, e isso vê-se na quantidade de investigação em psicologia cognitiva e em neurociência cognitiva. Este interesse chegou também a outras áreas da psicologia.
